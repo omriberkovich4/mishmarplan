@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>MishmarPlan &mdash; סידור עבודה שבועי</title>
+<meta name="theme-color" content="#b5482a" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%A8%E2%80%8D%F0%9F%8D%B3%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<div id="app-root">
+
+  <header class="topbar">
+    <button id="menu-toggle" class="icon-btn menu-toggle" aria-label="פתח תפריט">
+      <svg viewBox="0 0 24 24" width="24" height="24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="brand">
+      <span class="brand-logo">👨‍🍳</span>
+      <span class="brand-name">MishmarPlan</span>
+    </div>
+    <div class="topbar-spacer"></div>
+    <div class="topbar-week" id="topbar-week"></div>
+  </header>
+
+  <div class="app-body">
+    <nav id="main-nav" class="main-nav">
+      <button class="nav-item" data-view="schedule">
+        <span class="nav-icon">📋</span><span class="nav-label">סידור נוכחי</span>
+      </button>
+      <button class="nav-item" data-view="wizard">
+        <span class="nav-icon">🪄</span><span class="nav-label">סידור חדש</span>
+      </button>
+      <button class="nav-item" data-view="roster">
+        <span class="nav-icon">👥</span><span class="nav-label">עובדים</span>
+      </button>
+      <button class="nav-item" data-view="history">
+        <span class="nav-icon">🗂️</span><span class="nav-label">היסטוריה</span>
+      </button>
+    </nav>
+
+    <div id="nav-scrim" class="nav-scrim"></div>
+
+    <main id="view-root" class="view-root"></main>
+  </div>
+
+  <nav id="bottom-nav" class="bottom-nav">
+    <button class="nav-item" data-view="schedule"><span class="nav-icon">📋</span><span class="nav-label">סידור</span></button>
+    <button class="nav-item" data-view="wizard"><span class="nav-icon">🪄</span><span class="nav-label">חדש</span></button>
+    <button class="nav-item" data-view="roster"><span class="nav-icon">👥</span><span class="nav-label">עובדים</span></button>
+    <button class="nav-item" data-view="history"><span class="nav-icon">🗂️</span><span class="nav-label">היסטוריה</span></button>
+  </nav>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root"></div>
+</div>
+
+<script src="js/data/roles.js"></script>
+<script src="js/lib/storage.js"></script>
+<script src="js/lib/dateUtils.js"></script>
+<script src="js/lib/ui.js"></script>
+<script src="js/lib/scheduler.js"></script>
+<script src="js/state.js"></script>
+<script src="js/views/roster.js"></script>
+<script src="js/views/wizard.js"></script>
+<script src="js/views/schedule.js"></script>
+<script src="js/views/history.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
